@@ -1,0 +1,55 @@
+{
+  "demo_bookings": [
+    {
+      "id": 372588,
+      "created_at": "2026-07-07T05:14:16.670Z",
+      "name": "Test Validator",
+      "email": "validator@example.com",
+      "organization": "Testing Inc",
+      "message": "Hello from tests!"
+    },
+    {
+      "id": 787455,
+      "created_at": "2026-07-07T05:18:17.249Z",
+      "name": "Test Validator",
+      "email": "validator@example.com",
+      "organization": "Testing Inc",
+      "message": "Hello from tests!"
+    }
+  ],
+  "subscribers": [
+    {
+      "id": 896620,
+      "created_at": "2026-07-07T05:14:16.650Z",
+      "email": "test-51kr2j6l8@example.com"
+    },
+    {
+      "id": 875555,
+      "created_at": "2026-07-07T05:14:16.664Z",
+      "email": "double-sub@example.com"
+    },
+    {
+      "id": 269440,
+      "created_at": "2026-07-07T05:18:17.231Z",
+      "email": "test-52h45sahd@example.com"
+    }
+  ],
+  "users": [
+    {
+      "id": "mock-user-z4wzmans0",
+      "email": "user-39xnj1lmz@example.com",
+      "password": "Password123",
+      "user_metadata": {
+        "full_name": "New Tester User"
+      }
+    },
+    {
+      "id": "mock-user-wy2vt2knu",
+      "email": "user-opz65e7do@example.com",
+      "password": "Password123",
+      "user_metadata": {
+        "full_name": "New Tester User"
+      }
+    }
+  ]
+}
